@@ -16,6 +16,8 @@
 #include "rtc_base/system/rtc_export.h"
 #include "rtc_base/thread_annotations.h"
 
+#include <cstdint>
+
 namespace webrtc {
 
 // Asynchronously executes tasks in a way that guarantees that they're executed
